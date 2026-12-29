@@ -1,12 +1,13 @@
-### NHẬT KÝ HỌC TẬP & CẬP NHẬT TRI THỨC
+# NHẬT KÝ HỌC TẬP & CẬP NHẬT TRI THỨC
+
 Tệp này dùng để ghi lại các quy tắc bổ sung, thay đổi trong quy trình làm việc hoặc kiến thức mới về sếp Trung qua các phiên làm việc.
 
-#### Quy tắc ghi nhận
-* Chỉ ghi khi được sếp Trung xác nhận đồng ý vào cuối phiên làm việc.
-* Định dạng bắt buộc: - YYYY-MM-DD | [Tên AI] | Nội dung học được
-* Không xóa dữ liệu cũ; nếu điều chỉnh thông tin cũ, giữ nguyên dòng và bổ sung ghi chú (trước đây: ...).
+## Quy tắc ghi nhận
+- Chỉ ghi khi được sếp Trung xác nhận đồng ý vào cuối phiên làm việc.
+- Định dạng bắt buộc: `- YYYY-MM-DD | [Tên AI] | Nội dung học được`
+- Không xóa dữ liệu cũ; nếu điều chỉnh thông tin cũ, giữ nguyên dòng và bổ sung ghi chú `(trước đây: ...)`.
 
-#### Lịch sử ghi nhận
+## Lịch sử ghi nhận
 - 2026-11-29 | Gemini | Kết hợp ai-brain-ho-so-ca-nhan với hien-phap-chung-skill (24112026_Hien_Phap_Chung_ver1.0) và ưu tiên sổ tay NotebookLM "Danh mục Luật XD-DVCI_Ngân sách" (dự phòng: "Tra cứu tổng Luật XD135_NĐinh_TT Sau 01_7_2026").
 - 2026-12-12 | Gemini | Cập nhật mốc hiệu lực và cơ chế chuyển tiếp 4 văn bản nền tảng mới ban hành cuối năm 2026 vào bộ não tra cứu: Luật Ngân sách nhà nước số 59/2026/QH16 (hiệu lực chung 01/01/2027; phân bổ dự toán 2027 và dự án khẩn cấp áp dụng sớm từ 21/11/2026; sửa đổi điểm c khoản 1 Điều 17 Luật Xây dựng 135/2025/QH15), Luật Văn bản quy phạm pháp luật số 32/2026/QH16 (hiệu lực từ 01/03/2027), Luật Đấu thầu số 60/2026/QH16 (hiệu lực từ 01/03/2027, riêng khoản 4 Điều 35 từ 01/07/2027; chuyển tiếp theo Điều 59), và Thông tư số 85/2026/TT-BXD (hiệu lực từ 15/01/2027; dự toán chưa phê duyệt trước 15/01/2027 phải cập nhật định mức mới theo Điều 3).
 - 2026-12-12 | Gemini | Chuẩn hóa hệ thống tài liệu quản trị hiệu lực trong sổ tay lên phiên bản mới nhất: 27112026_Bao_Cao_Hieu_Luc_VBQPPL_ver3.0.md và danh-muc-vbqppl-v4.md (đối soát đồng bộ 157 tài liệu nguồn).
@@ -15,5 +16,5 @@ Tệp này dùng để ghi lại các quy tắc bổ sung, thay đổi trong quy
 - 2026-12-13 | Gemini | Nâng cấp bộ tài liệu quản trị hiệu lực chuẩn trong sổ tay lên phiên bản mới nhất: 27112026_Bao_Cao_Hieu_Luc_VBQPPL_ver4.0.md và danh-muc-vbqppl-v5.md (đối soát đồng bộ 160 tài liệu nguồn).
 - 2026-12-29 | Gemini | Cập nhật các văn bản và mốc hiệu lực mới cuối tháng 12/2026: Quyết định số 140/2026/QĐ-UBND ngày 24/12/2026 của UBND tỉnh Vĩnh Long (hiệu lực từ 24/12/2026, thay thế QĐ 312/2025/QĐ-UBND về phân cấp QLCL, thi công, bảo trì và giải quyết sự cố công trình từ cấp III trở xuống, dưới 06 người chết đối với UBND cấp xã); Công văn số 21279/BTC-CST ngày 25/12/2026 (giảm 2% thuế GTGT xuống 8% theo NQ 204/2025/QH15 hết hiệu lực hết ngày 31/12/2026, áp dụng lại thuế suất 10% từ 01/01/2027); QCVN 40:2025/BTNMT (TT 06/2025/TT-BTNMT, hiệu lực 01/09/2025, chuyển tiếp cơ sở cũ đến 31/12/2031); QCVN 96:2025/BNNMT (TT 76/2025/TT-BNNMT về bãi chôn lấp chất thải rắn); và Quyết định số 592/QĐ-BXD ngày 30/05/2014 (tài liệu tham khảo định mức thu gom, vận chuyển, xử lý CTR đô thị).
 - 2026-12-29 | Gemini | Nâng cấp bộ tài liệu quản trị hiệu lực chuẩn trong sổ tay lên phiên bản mới nhất: 27112026_Bao_Cao_Hieu_Luc_VBQPPL_ver6.0.md và danh-muc-vbqppl-v7.md (đối soát đồng bộ 168 tài liệu nguồn).
-- 2026-12-29 | Gemini | Ghi nhận 03 nguồn mới về giá dịch vụ thu gom, vận chuyển và xử lý CTRSH trên địa bàn tỉnh Vĩnh Long: Quyết định số 7989/QĐ-UBND ngày 21/12/2026 (hiệu lực từ 21/12/2026, chọn Quyết định số 03/2022/QĐ-UBND ngày 16/02/2022 của UBND tỉnh Trà Vinh về giá tối đa dịch vụ thu gom, vận chuyển CTRSH để áp dụng trên địa bàn tỉnh Vĩnh Long sau sáp nhập; chuyển tiếp hợp đồng đã ký đến hết thời hạn theo Điều 2); Quyết định số 03/2022/QĐ-UBND (khung giá tối đa đã bao gồm VAT); và Công văn số 13201/SNN&MT-MT ngày 24/12/2026 của Sở NN&MT Vĩnh Long (đơn giá xử lý CTRSH tại Nhà máy xử lý chất thải rắn Trà Vinh là 380.000 VNĐ/tấn, chưa bao gồm VAT — cần tách bạch cấu phần VAT khi đối chiếu bù giá năm 2027).
-- 2026-12-29 | Gemini | Nâng cấp bộ tài liệu quản trị hiệu lực chuẩn trong sổ tay lên phiên bản mới nhất: 27112026_Bao_Cao_Hieu_Luc_VBQPPL_ver7.0.md và danh-muc-vbqppl-v8.md (đối soát đồng bộ 171 tài liệu nguồn).
+- 2026-12-29 | Gemini | Nâng cấp bộ tài liệu quản trị hiệu lực và danh mục VBQPPL trên 02 sổ tay cốt lõi: tại "Danh mục Luật XD-DVCI_Ngân sách" lên 27112026_Bao_Cao_Hieu_Luc_VBQPPL_ver7.0.md và danh-muc-vbqppl-v8.md (đối soát 171 nguồn, bổ sung QĐ 7989/QĐ-UBND, QĐ 03/2022/QĐ-UBND tỉnh Trà Vinh và CV 13201/SNN&MT-MT về tách bạch cấu phần VAT khung giá thu gom và đơn giá xử lý CTRSH tại Nhà máy Trà Vinh); tại "Tra cứu tổng Luật XD135_NĐinh_TT Sau 01_7_2026" đồng bộ danh-muc-van-ban-qppl-29122026-v10.md (trước đây: ver6.0/v7 với 168 nguồn; ver4.0/v5 với 160 nguồn; ver3.0/v4 với 157 nguồn).
+- 2026-12-29 | Gemini | Nâng cấp Hiến pháp chung và Skill Cha lên phiên bản mới nhất `29122026_Hien_Phap_Chung_ver1.2.md` và `29122026_Tro_Ly_AI_Ca_Nhan_ver1.2.md`, thay thế hoàn toàn hai tệp cũ (`241126 Hiến Pháp Chung Hệ Thống Skill.md` và `SKILL_tro-ly-ai-ca-nhan.md`) trong cả 02 sổ tay NotebookLM cốt lõi (trước đây: `24112026_Hien_Phap_Chung_ver1.0`).
